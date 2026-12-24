@@ -1,0 +1,32 @@
+# 模型参数全部可改，不要写死在代码里。
+model: muse-video-2.0
+base_url: https://creative.tokenfree.dev
+resolution: 720p
+ratio: "16:9"
+duration: 5
+poll_interval_seconds: 10
+poll_timeout_seconds: 1800
+output_dir: output/test
+# 单次任务刊例价上限（美元）。超过则拒绝提交。
+max_spend_usd: 100
+
+# 造片工厂刊例价，美元。实际账单以账户倍率为准。
+pricing:
+  muse-video-2.0:
+    unit: second
+    usd_per_second: 0.03
+  muse-video:
+    unit: second
+    usd_per_second: 0.03
+  omni-1.2-flash:
+    unit: second
+    usd_per_second: 0.10
+  seedance-2.5:
+    unit: second
+    usd_per_second: 0.65
+  wan3-t:
+    unit: request
+    usd_per_request: 1.80
+  magi-2:
+    unit: request
+    usd_per_request: 3.20

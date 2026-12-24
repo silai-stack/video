@@ -1,0 +1,16 @@
+xiaoli:
+  name: 小李
+  role: 销售
+  appearance: 东亚年轻女性，长棕卷发，黑色毛绒短外套，白色上衣，黑色皮革中裙，黑色过膝靴
+  refs:
+    - assets/characters/小李.png
+    - assets/characters/小李 三视图.png
+    - assets/characters/小李Q版.png
+liuzong:
+  name: 刘总
+  role: 主管
+  appearance: 东亚年轻男性，短黑发，棕色长袖衬衫，黑色西裤，黑色皮鞋
+  refs:
+    - assets/characters/刘总.png
+    - assets/characters/刘总三视图.png
+    - assets/characters/刘总Q版.png
