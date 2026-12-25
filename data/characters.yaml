@@ -1,16 +1,92 @@
 xiaoli:
+  id: xiaoli
   name: 小李
   role: 销售
-  appearance: 东亚年轻女性，长棕卷发，黑色毛绒短外套，白色上衣，黑色皮革中裙，黑色过膝靴
+  appearance: 东亚年轻女性，长棕卷发
+  wardrobe:
+    default: 黑色毛绒短外套，白色上衣，黑色皮革中裙，黑色过膝靴
   refs:
-    - assets/characters/小李.png
-    - assets/characters/小李 三视图.png
-    - assets/characters/小李Q版.png
+    face:
+      path: assets/characters/小李_面部.png
+      url: https://cdn.jsdelivr.net/gh/silai-stack/video@5f424c05a128546b69b74d17f40bd68e15b07f8d/assets/characters/%E5%B0%8F%E6%9D%8E_%E9%9D%A2%E9%83%A8.png
+    full:
+      path: assets/characters/小李.png
+      url: https://cdn.jsdelivr.net/gh/silai-stack/video@5f424c05a128546b69b74d17f40bd68e15b07f8d/assets/characters/%E5%B0%8F%E6%9D%8E.png
+    side:
+      path: assets/characters/小李_侧面.png
+      url: https://cdn.jsdelivr.net/gh/silai-stack/video@b3614d100786952d97f3bd21b330b2d9c7bcb05c/assets/characters/%E5%B0%8F%E6%9D%8E_%E4%BE%A7%E9%9D%A2.png
+    back:
+      path: assets/characters/小李_背面.png
+      url: https://cdn.jsdelivr.net/gh/silai-stack/video@5f424c05a128546b69b74d17f40bd68e15b07f8d/assets/characters/%E5%B0%8F%E6%9D%8E_%E8%83%8C%E9%9D%A2.png
+    chibi:
+      path: assets/characters/小李Q版.png
+      url: https://cdn.jsdelivr.net/gh/silai-stack/video@main/assets/characters/%E5%B0%8F%E6%9D%8EQ%E7%89%88.png
 liuzong:
+  id: liuzong
   name: 刘总
   role: 主管
-  appearance: 东亚年轻男性，短黑发，棕色长袖衬衫，黑色西裤，黑色皮鞋
+  appearance: 东亚年轻男性，短黑发
+  wardrobe:
+    default: 棕色长袖衬衫，黑色西裤，黑色皮鞋
   refs:
-    - assets/characters/刘总.png
-    - assets/characters/刘总三视图.png
-    - assets/characters/刘总Q版.png
+    face:
+      path: assets/characters/刘总_面部.png
+      url: https://cdn.jsdelivr.net/gh/silai-stack/video@5f424c05a128546b69b74d17f40bd68e15b07f8d/assets/characters/%E5%88%98%E6%80%BB_%E9%9D%A2%E9%83%A8.png
+    full:
+      path: assets/characters/刘总.png
+      url: https://cdn.jsdelivr.net/gh/silai-stack/video@5f424c05a128546b69b74d17f40bd68e15b07f8d/assets/characters/%E5%88%98%E6%80%BB.png
+    side:
+      path: assets/characters/刘总_侧面.png
+      url: https://cdn.jsdelivr.net/gh/silai-stack/video@5f424c05a128546b69b74d17f40bd68e15b07f8d/assets/characters/%E5%88%98%E6%80%BB_%E4%BE%A7%E9%9D%A2.png
+    back:
+      path: assets/characters/刘总_背面.png
+      url: https://cdn.jsdelivr.net/gh/silai-stack/video@5f424c05a128546b69b74d17f40bd68e15b07f8d/assets/characters/%E5%88%98%E6%80%BB_%E8%83%8C%E9%9D%A2.png
+    chibi:
+      path: assets/characters/刘总Q版.png
+      url: https://cdn.jsdelivr.net/gh/silai-stack/video@main/assets/characters/%E5%88%98%E6%80%BBQ%E7%89%88.png
+xiaoyang:
+  id: xiaoyang
+  name: 小杨
+  role: 同事
+  appearance: 东亚年轻男性，短黑发，不戴眼镜，圆脸
+  wardrobe:
+    default: 米白圆领毛衣，胸前绿色小熊图案，蓝色牛仔裤，白绿运动鞋，左手黑色手表
+  refs:
+    face:
+      path: assets/characters/小杨_面部.png
+      url: https://cdn.jsdelivr.net/gh/silai-stack/video@26b33d6cb36ae990fec1a39dc660d263abef0c59/assets/characters/%E5%B0%8F%E6%9D%A8_%E9%9D%A2%E9%83%A8.png
+    full:
+      path: assets/characters/小杨.png
+      url: https://cdn.jsdelivr.net/gh/silai-stack/video@26b33d6cb36ae990fec1a39dc660d263abef0c59/assets/characters/%E5%B0%8F%E6%9D%A8.png
+    side:
+      path: assets/characters/小杨_侧面.png
+      url: https://cdn.jsdelivr.net/gh/silai-stack/video@26b33d6cb36ae990fec1a39dc660d263abef0c59/assets/characters/%E5%B0%8F%E6%9D%A8_%E4%BE%A7%E9%9D%A2.png
+    back:
+      path: assets/characters/小杨_背面.png
+      url: https://cdn.jsdelivr.net/gh/silai-stack/video@26b33d6cb36ae990fec1a39dc660d263abef0c59/assets/characters/%E5%B0%8F%E6%9D%A8_%E8%83%8C%E9%9D%A2.png
+    chibi:
+      path: assets/characters/小杨Q版.png
+      url: https://cdn.jsdelivr.net/gh/silai-stack/video@26b33d6cb36ae990fec1a39dc660d263abef0c59/assets/characters/%E5%B0%8F%E6%9D%A8Q%E7%89%88.png
+zhangjie:
+  id: zhangjie
+  name: 张姐
+  role: 财务
+  appearance: 东亚年轻女性，黑色长发披肩，细黑框眼镜
+  wardrobe:
+    default: 白色长袖衬衫，黑色西裤，黑色尖头平底鞋，黑色挂绳工牌
+  refs:
+    face:
+      path: assets/characters/张姐_面部.png
+      url: https://cdn.jsdelivr.net/gh/silai-stack/video@26b33d6cb36ae990fec1a39dc660d263abef0c59/assets/characters/%E5%BC%A0%E5%A7%90_%E9%9D%A2%E9%83%A8.png
+    full:
+      path: assets/characters/张姐.png
+      url: https://cdn.jsdelivr.net/gh/silai-stack/video@26b33d6cb36ae990fec1a39dc660d263abef0c59/assets/characters/%E5%BC%A0%E5%A7%90.png
+    side:
+      path: assets/characters/张姐_侧面.png
+      url: https://cdn.jsdelivr.net/gh/silai-stack/video@26b33d6cb36ae990fec1a39dc660d263abef0c59/assets/characters/%E5%BC%A0%E5%A7%90_%E4%BE%A7%E9%9D%A2.png
+    back:
+      path: assets/characters/张姐_背面.png
+      url: https://cdn.jsdelivr.net/gh/silai-stack/video@26b33d6cb36ae990fec1a39dc660d263abef0c59/assets/characters/%E5%BC%A0%E5%A7%90_%E8%83%8C%E9%9D%A2.png
+    chibi:
+      path: assets/characters/张姐Q版.png
+      url: https://cdn.jsdelivr.net/gh/silai-stack/video@26b33d6cb36ae990fec1a39dc660d263abef0c59/assets/characters/%E5%BC%A0%E5%A7%90Q%E7%89%88.png
