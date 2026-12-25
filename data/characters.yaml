@@ -54,19 +54,19 @@ xiaoyang:
   refs:
     face:
       path: assets/characters/小杨_面部.png
-      url: https://cdn.jsdelivr.net/gh/silai-stack/video@26b33d6cb36ae990fec1a39dc660d263abef0c59/assets/characters/%E5%B0%8F%E6%9D%A8_%E9%9D%A2%E9%83%A8.png
+      url: https://cdn.jsdelivr.net/gh/silai-stack/video@48312c73127cdad22da4f34536a263b9446b1e6f/assets/characters/%E5%B0%8F%E6%9D%A8_%E9%9D%A2%E9%83%A8.png
     full:
       path: assets/characters/小杨.png
-      url: https://cdn.jsdelivr.net/gh/silai-stack/video@26b33d6cb36ae990fec1a39dc660d263abef0c59/assets/characters/%E5%B0%8F%E6%9D%A8.png
+      url: https://cdn.jsdelivr.net/gh/silai-stack/video@48312c73127cdad22da4f34536a263b9446b1e6f/assets/characters/%E5%B0%8F%E6%9D%A8.png
     side:
       path: assets/characters/小杨_侧面.png
-      url: https://cdn.jsdelivr.net/gh/silai-stack/video@26b33d6cb36ae990fec1a39dc660d263abef0c59/assets/characters/%E5%B0%8F%E6%9D%A8_%E4%BE%A7%E9%9D%A2.png
+      url: https://cdn.jsdelivr.net/gh/silai-stack/video@48312c73127cdad22da4f34536a263b9446b1e6f/assets/characters/%E5%B0%8F%E6%9D%A8_%E4%BE%A7%E9%9D%A2.png
     back:
       path: assets/characters/小杨_背面.png
-      url: https://cdn.jsdelivr.net/gh/silai-stack/video@26b33d6cb36ae990fec1a39dc660d263abef0c59/assets/characters/%E5%B0%8F%E6%9D%A8_%E8%83%8C%E9%9D%A2.png
+      url: https://cdn.jsdelivr.net/gh/silai-stack/video@48312c73127cdad22da4f34536a263b9446b1e6f/assets/characters/%E5%B0%8F%E6%9D%A8_%E8%83%8C%E9%9D%A2.png
     chibi:
       path: assets/characters/小杨Q版.png
-      url: https://cdn.jsdelivr.net/gh/silai-stack/video@26b33d6cb36ae990fec1a39dc660d263abef0c59/assets/characters/%E5%B0%8F%E6%9D%A8Q%E7%89%88.png
+      url: https://cdn.jsdelivr.net/gh/silai-stack/video@48312c73127cdad22da4f34536a263b9446b1e6f/assets/characters/%E5%B0%8F%E6%9D%A8Q%E7%89%88.png
 zhangjie:
   id: zhangjie
   name: 张姐
@@ -77,16 +77,16 @@ zhangjie:
   refs:
     face:
       path: assets/characters/张姐_面部.png
-      url: https://cdn.jsdelivr.net/gh/silai-stack/video@26b33d6cb36ae990fec1a39dc660d263abef0c59/assets/characters/%E5%BC%A0%E5%A7%90_%E9%9D%A2%E9%83%A8.png
+      url: https://cdn.jsdelivr.net/gh/silai-stack/video@48312c73127cdad22da4f34536a263b9446b1e6f/assets/characters/%E5%BC%A0%E5%A7%90_%E9%9D%A2%E9%83%A8.png
     full:
       path: assets/characters/张姐.png
-      url: https://cdn.jsdelivr.net/gh/silai-stack/video@26b33d6cb36ae990fec1a39dc660d263abef0c59/assets/characters/%E5%BC%A0%E5%A7%90.png
+      url: https://cdn.jsdelivr.net/gh/silai-stack/video@48312c73127cdad22da4f34536a263b9446b1e6f/assets/characters/%E5%BC%A0%E5%A7%90.png
     side:
       path: assets/characters/张姐_侧面.png
-      url: https://cdn.jsdelivr.net/gh/silai-stack/video@26b33d6cb36ae990fec1a39dc660d263abef0c59/assets/characters/%E5%BC%A0%E5%A7%90_%E4%BE%A7%E9%9D%A2.png
+      url: https://cdn.jsdelivr.net/gh/silai-stack/video@48312c73127cdad22da4f34536a263b9446b1e6f/assets/characters/%E5%BC%A0%E5%A7%90_%E4%BE%A7%E9%9D%A2.png
     back:
       path: assets/characters/张姐_背面.png
-      url: https://cdn.jsdelivr.net/gh/silai-stack/video@26b33d6cb36ae990fec1a39dc660d263abef0c59/assets/characters/%E5%BC%A0%E5%A7%90_%E8%83%8C%E9%9D%A2.png
+      url: https://cdn.jsdelivr.net/gh/silai-stack/video@48312c73127cdad22da4f34536a263b9446b1e6f/assets/characters/%E5%BC%A0%E5%A7%90_%E8%83%8C%E9%9D%A2.png
     chibi:
       path: assets/characters/张姐Q版.png
-      url: https://cdn.jsdelivr.net/gh/silai-stack/video@26b33d6cb36ae990fec1a39dc660d263abef0c59/assets/characters/%E5%BC%A0%E5%A7%90Q%E7%89%88.png
+      url: https://cdn.jsdelivr.net/gh/silai-stack/video@48312c73127cdad22da4f34536a263b9446b1e6f/assets/characters/%E5%BC%A0%E5%A7%90Q%E7%89%88.png
